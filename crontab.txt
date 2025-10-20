@@ -1,0 +1,4 @@
+0 0 * * * /home/admin/scripts/archive_project.sh > /home/admin/logs/archive_project.log 2>&1
+0 0 * * * /home/admin/scripts/ram_monitoring.sh > /home/admin/logs/ram_monitoring.log 2>&1
+0 0 * * * /home/admin/scripts/user-make-updated.sh > /home/admin/logs/user-make-updated.log 2>&1
+0 0 * * * /home/admin/scripts/aws_resource_monitoring.sh > /home/admin/logs/aws_resource_monitoring.log 2>&1
